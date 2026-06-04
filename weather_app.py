@@ -56,12 +56,11 @@ if __name__ == '__main__':
     
     # Выводим результат
     if weather_data:
-        print("\n" + "="*30)
+        print()
         print(f"Город: {weather_data['город']}")
         print(f"Температура: {weather_data['температура']}°C")
         print(f"Описание: {weather_data['описание']}")
         print(f"Влажность: {weather_data['влажность']}%")
         print(f"Скорость ветра: {weather_data['ветер']} м/с")
-        print("="*30)
     else:
         print("Не удалось получить погоду")
